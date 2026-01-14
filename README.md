@@ -79,4 +79,4 @@ TailwindCSS (CDN)
 
 Bcrypt.js
 
-Desenvolvido por [Seu Nome].
+Desenvolvido por Kawan Costa.
